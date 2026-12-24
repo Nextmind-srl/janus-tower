@@ -5,7 +5,7 @@ description = "JanusTower — Cloud AI FinOps, Shadow AI & Security Posture Cont
 requires-python = ">=3.11"
 license = "MIT"
 dependencies = [
-    "urllib3==2.8.0",
+    "urllib3==2.8.1",
 ]
 
 [tool.ruff]
